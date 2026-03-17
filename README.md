@@ -1,16 +1,19 @@
 # task
 
-A new Flutter project.
+Flutter app :
 
-## Getting Started
+- Auth UI flow (Login + Sign Up)
+- Analytics dashboard tab
+- Menu Section
 
-This project is a starting point for a Flutter application.
+## Assets
 
-A few resources to get you started if this is your first Flutter project:
+The UI depends on assets declared in `pubspec.yaml`, including:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- `assets/world_maps.json` (Syncfusion map shapes)
+- `assets/icons/` (SVG icon set)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Assumptions / Notes
+
+- Authentication is UI-only (no backend); navigation is routed to the analytics screen.
+- Use any @xyz.com and minimum 6 letters/numbers to get login.
